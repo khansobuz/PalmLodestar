@@ -1,5 +1,4 @@
-# 🌴 PalmLodestar: Crease-Guided Learning for Cross-Dataset Palmprint Verification
-
+# 🖐️ PalmLodestar: Crease-Guided Learning for Cross-Dataset Palmprint Verification
  
 ---
 
@@ -133,14 +132,7 @@ Detailed quantitative comparisons, ablation studies, and qualitative visualizati
 
 If you find this work useful, please consider citing our paper:
 
-```bibtex
-@article{khan2026palmlodestar,
-  title={PalmLodestar: Crease-Guided Learning for Cross-Dataset Palmprint Verification},
-  author={Khan, Md Sabuj and Zhong, Ting and Zamir, Muhammad and Zhou, Fan},
-  journal={Under preparation},
-  year={2026}
-}
-```
+ 
 
 ## 🙏 Acknowledgements
 
@@ -156,4 +148,4 @@ Chengdu, China
 
 ---
 
-\<p align="center">   ⭐ If you find this research useful, please consider starring this repository!   \<br>   \<strong>PalmLodestar — Learning robust palmprint representations across domains.\</strong> \</p>
+ 
